@@ -68,4 +68,5 @@ All CC0 1.0 Universal. Trimmed and resized to 96 pixels.
 
 - Scenery models (trees, rocks, bush) and 148 of the item pictures come from BC's own game Keeper of the Hollow.
 - The car, the world, the chimes and the engine sound are made in code for this game.
+- The jump landing thump and the lap start, lap finish and best lap chimes (`audio/land.wav`, `lap_start.wav`, `lap_end.wav`, `lap_best.wav`, v0.9.1) are made in code for this game by `tools/make_chimes.py --new`.
 - Title font: Righteous, SIL Open Font License 1.1. Start screen, game page and Game Shelf card name (G5.21 Title, 2026-11-18). License text in `FONT-LICENSE-Righteous.txt`.

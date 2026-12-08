@@ -1,10 +1,20 @@
 # The Scenic Route: backlog
 
-Updated 2026-11-20 for v0.9.0. BC decides the order.
+Updated 2026-12-08 for v0.9.1. BC decides the order.
 
 Sources reviewed: art of rally (Funselektor), over the hill (Funselektor and Strelka Games), Slow Roads, Easy Breezy Drive, Easy Delivery Co. and round-ups of relaxed driving games.
 
 ## Done
+
+- v0.9.1 (2026-12-08), Smoother drive (BC, 2026-12-08: "0.9.1 fixes first", after a whole-game review): loading screen (item 30), messages queue (42), landing and lap sounds (43), knocked cones and boards go back when you drive away (55), the phone buzzes (vibrate permission, kit 1.23.0 finding), a slot's ghosts go with the slot, the best lap and its ghost save together, Reset car stops a lap, auto drive backs out when stuck, a ghost switched on mid-lap shows at once, letters always get a road spot. Kit 1.29.0. Fresh review (G7.14): no must fix, two should fix items fixed.
+
+### Judgment calls in v0.9.1 (BC to confirm or change)
+
+1. Auto drive unstick: while backing up the wheels turn away from the road, so the nose swings back toward it. Third stuck in a row resets the car.
+2. A message sent while the game is paused waits in the queue and shows on Resume. Going to the title card clears the queue.
+3. Reset car also disarms the lap gate, so a reset onto the gate starts no lap.
+4. Cones and boards go back only when the car is over 120 m away. A far camera may see one stand back up.
+5. Test drives keep their ghosts in slot 0, which no player save uses.
 
 - v0.9.0 (2026-11-20): ghost car of your best lap on each circuit (items 48 and 15), with a Settings switch. Handling, chase camera, jumps, drifts and lap timing now from kit 1.21.0 (K5, K11), same drive as 0.8.3. No 60 frame cap on phones (G6.20). The version shown in game fixed (0.8.3 showed 0.8.2). BC, 2026-11-20: "move to updating scenic route first".
 
@@ -64,7 +74,10 @@ Sources reviewed: art of rally (Funselektor), over the hill (Funselektor and Str
 
 ## Now
 
-- Staged for the next release (BC, 2026-11-19, 10:32 PM): full screen by default in the browser (G5.11, standards 19b). Pull kit 1.17.0 with `sync_common.sh`: the game goes full screen on the first tap, click or key press, and remembers when the player turns it off. Test: `tests/common` browser run, first click sets full screen. Also take G6.20 (120 frames a second) at the same release.
+- Next release proposed (2026-12-08 review): 0.10.0 Find your way. A map screen with your position, circuits, ramps and finds left per biome, fast travel to each circuit and a finder arrow (items 25, 26 and 29). BC to pick.
+- Notes from the 0.9.1 fresh review: a landing at a lap gate cuts the lap chime (one chime player), "Back on the road" twice in a row shows twice, a restored backup code keeps that slot's old ghost files on disk (hidden by the time match), no test drives the real Tester tools paths that delete ghosts.
+- Still waiting on BC's details: drive feel and jumps (Needs work, 2026-11-19).
+- Done in v0.9.0: full screen by default in the browser (kit 1.17.0) and no 60 frame cap (G6.20).
 - Playtest sweep results (BC, 2026-11-19, 8:59 PM):
   - Good: upright view and upright touch steering.
   - Needs work (details asked): overall drive feel and jumps.
@@ -90,7 +103,7 @@ Finding your way
 29. Fast travel from the map to any biome or circuit you have visited.
 
 Starting and stopping
-30. Loading screen with a progress bar while the world builds. Today the screen sits blank for a few seconds.
+30. Done in v0.9.1. Loading screen with a progress bar while the world builds. Today the screen sits blank for a few seconds.
 31. Start where you left off: save the car's position and the biome.
 32. First-run tips: three short cards for steering, the menu and finds.
 33. "What is new" card after an update.
@@ -106,8 +119,8 @@ Controls and comfort
 41. Larger text option and glow colours that work for colour-blind players.
 
 Feedback while you drive
-42. Messages queue up. Today a new message replaces the last one, so an achievement hides a jump result.
-43. Sounds for a jump landing, a lap start and a lap finish.
+42. Done in v0.9.1. Messages queue up. Today a new message replaces the last one, so an achievement hides a jump result.
+43. Done in v0.9.1. Sounds for a jump landing, a lap start and a lap finish.
 44. Lap clock shows the gap to your best while you drive.
 45. A find chime that rises in pitch as a biome's set nears completion.
 
@@ -123,7 +136,7 @@ Reasons to come back
 
 Housekeeping found in the review
 54. Remove the number-key test shortcuts from release builds. They let a player trigger Grand Tour without driving. Done in the source on 2026-11-15 for G7.8: test keys work only with `?test` or in the editor. Ships with the next release.
-55. Cones and boards stay scattered until the game reloads. Put them back when you drive away.
+55. Done in v0.9.1. Cones and boards stay scattered until the game reloads. Put them back when you drive away.
 56. The open menu needs two rows on some screens. Group options or shorten labels.
 57. Bridges sit on raised banks. Build true spans.
 58. Item pictures come in mixed styles. Redraw or replace the odd ones.
