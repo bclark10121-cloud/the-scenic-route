@@ -1,10 +1,20 @@
 # The Scenic Route: backlog
 
-Updated 2026-12-08 for v0.9.1. BC decides the order.
+Updated 2026-12-09 for v0.10.0. BC decides the order.
 
 Sources reviewed: art of rally (Funselektor), over the hill (Funselektor and Strelka Games), Slow Roads, Easy Breezy Drive, Easy Delivery Co. and round-ups of relaxed driving games.
 
 ## Done
+
+- v0.10.0 (2026-12-09), Find your way (BC, 2026-12-09: "yes start .10.0"): map screen with finds left per biome (item 25), fast travel to visited circuits (29), finder arrow, off by default (26). Map on N and D-pad down, in Change controls. A message when a circuit joins the map. Fresh review (G7.14) findings fixed.
+
+### Judgment calls in v0.10.0 (BC to confirm or change)
+
+1. Finder arrow is off by default, so the hunt stays your choice.
+2. The arrow is a 2D gold chevron on a ring around the car, not a 3D arrow on the road: from the high chase camera a 3D one would be a few pixels across.
+3. A circuit counts as visited within 60 m of its gate. Old saves start with none.
+4. Fast travel lands about 26 m before the gate, facing it. The lap starts when you drive through.
+5. The map is drawn from the game's own ground colours, with the six circuits in red when visited and grey when not.
 
 - v0.9.1 (2026-12-08), Smoother drive (BC, 2026-12-08: "0.9.1 fixes first", after a whole-game review): loading screen (item 30), messages queue (42), landing and lap sounds (43), knocked cones and boards go back when you drive away (55), the phone buzzes (vibrate permission, kit 1.23.0 finding), a slot's ghosts go with the slot, the best lap and its ghost save together, Reset car stops a lap, auto drive backs out when stuck, a ghost switched on mid-lap shows at once, letters always get a road spot. Kit 1.29.0. Fresh review (G7.14): no must fix, two should fix items fixed.
 
@@ -74,7 +84,8 @@ Sources reviewed: art of rally (Funselektor), over the hill (Funselektor and Str
 
 ## Now
 
-- Next release proposed (2026-12-08 review): 0.10.0 Find your way. A map screen with your position, circuits, ramps and finds left per biome, fast travel to each circuit and a finder arrow (items 25, 26 and 29). BC to pick.
+- Next release: BC picks. Choices: Cherry Blossom Hills (the next biome, about 34 finds), car select and paint (items 1 and 2 under Asked for by BC), signposts at junctions (28), journal by biome with hints (27), or drive feel and jumps from BC's notes.
+- The game page pictures still show the row of buttons from before 0.4.2 (G1.13). Refresh them with BC's OK.
 - Notes from the 0.9.1 fresh review: a landing at a lap gate cuts the lap chime (one chime player), "Back on the road" twice in a row shows twice, a restored backup code keeps that slot's old ghost files on disk (hidden by the time match), no test drives the real Tester tools paths that delete ghosts.
 - Still waiting on BC's details: drive feel and jumps (Needs work, 2026-11-19).
 - Done in v0.9.0: full screen by default in the browser (kit 1.17.0) and no 60 frame cap (G6.20).
@@ -96,11 +107,11 @@ Sources reviewed: art of rally (Funselektor), over the hill (Funselektor and Str
 A review of the whole game at v0.5.1, aimed at smoother play and reasons to come back. BC picks by number.
 
 Finding your way
-25. Map screen: your position, roads, circuits, ramps and how many finds are left in each biome.
-26. Finder arrow: a small arrow or a warmer and colder chime that points to the nearest thing you have not found. On and off in the menu.
+25. Done in v0.10.0. Map screen: your position, roads, circuits, ramps and how many finds are left in each biome.
+26. Done in v0.10.0. Finder arrow: a small arrow or a warmer and colder chime that points to the nearest thing you have not found. On and off in the menu.
 27. Journal by biome, with each item's name and a hint for the missing ones.
 28. Signposts at junctions that name the biome or circuit each road leads to.
-29. Fast travel from the map to any biome or circuit you have visited.
+29. Done in v0.10.0 (circuits only). Fast travel from the map to any biome or circuit you have visited.
 
 Starting and stopping
 30. Done in v0.9.1. Loading screen with a progress bar while the world builds. Today the screen sits blank for a few seconds.
