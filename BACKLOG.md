@@ -97,7 +97,7 @@ Sources reviewed: art of rally (Funselektor), over the hill (Funselektor and Str
 ## Now
 
 - Next release: BC picks. Choices: Tropical Island (the next biome, about 34 finds), car select and paint (items 1 and 2 under Asked for by BC), signposts at junctions (28), journal by biome with hints (27), or drive feel and jumps from BC's notes.
-- The game page pictures still show the row of buttons from before 0.4.2 (G1.13). Refresh them with BC's OK.
+- Done in v0.11.0: the three game page pictures are new, from this build (G1.13). The Game Shelf card picture is still the old one: BC picks from three options.
 - Notes from the 0.9.1 fresh review: a landing at a lap gate cuts the lap chime (one chime player), "Back on the road" twice in a row shows twice, a restored backup code keeps that slot's old ghost files on disk (hidden by the time match), no test drives the real Tester tools paths that delete ghosts.
 - Notes from the 0.11.0 fresh review: no test key goes to Cherry Blossom Hills (Tester tools does), petals could skip their tick when faded out, petals start above the camera and some end under the ground, `--track=` in look_shot.gd has no range check.
 - Still waiting on BC's details: drive feel and jumps (Needs work, 2026-11-19).
