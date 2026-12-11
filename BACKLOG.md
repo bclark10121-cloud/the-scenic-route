@@ -1,10 +1,22 @@
 # The Scenic Route: backlog
 
-Updated 2026-12-09 for v0.10.0. BC decides the order.
+Updated 2026-12-11 for v0.11.0. BC decides the order.
 
 Sources reviewed: art of rally (Funselektor), over the hill (Funselektor and Strelka Games), Slow Roads, Easy Breezy Drive, Easy Delivery Co. and round-ups of relaxed driving games.
 
 ## Done
+
+- v0.11.0 (2026-12-11), Cherry Blossom Hills (BC, 2026-12-10: "Cherry Blossom Hills"): the seventh biome from the biome plan, with pink and pale blossom trees, falling petals (half on Picture Low or Battery saver), a new main road, a seventh lap circuit, 34 new finds (232 in all) and its own song, "Happy, but a little off" by Holizna (CC0). Fresh review (G7.14): no must fix, should fix items fixed.
+
+### Judgment calls in v0.11.0 (BC to confirm or change)
+
+1. The ground stays green with pink trees. A pink ground tint blended to a dull beige, so it was left out.
+2. Patch.gg had no butterfly, kite, lantern or koi pictures. The 34 finds are farm animals, garden life, blossom and spring flowers.
+3. Some pictures may read oddly: Yarrow, Husky Pup, Bamboo and Wreath. Swap any you dislike.
+4. Some Snow Pass finds moved to new spots, because the pass now shares an edge with the new hills. Saves keep every find.
+5. Old saves keep Grand Tour and Circuit Master if already earned with six biomes.
+6. The song was checked for level (-18 LUFS) but not listened to in full. Its loop seam is unchecked.
+7. The Map shows the new biome in green, from its grass colour.
 
 - v0.10.0 (2026-12-09), Find your way (BC, 2026-12-09: "yes start .10.0"): map screen with finds left per biome (item 25), fast travel to visited circuits (29), finder arrow, off by default (26). Map on N and D-pad down, in Change controls. A message when a circuit joins the map. Fresh review (G7.14) findings fixed.
 
@@ -84,9 +96,10 @@ Sources reviewed: art of rally (Funselektor), over the hill (Funselektor and Str
 
 ## Now
 
-- Next release: BC picks. Choices: Cherry Blossom Hills (the next biome, about 34 finds), car select and paint (items 1 and 2 under Asked for by BC), signposts at junctions (28), journal by biome with hints (27), or drive feel and jumps from BC's notes.
+- Next release: BC picks. Choices: Tropical Island (the next biome, about 34 finds), car select and paint (items 1 and 2 under Asked for by BC), signposts at junctions (28), journal by biome with hints (27), or drive feel and jumps from BC's notes.
 - The game page pictures still show the row of buttons from before 0.4.2 (G1.13). Refresh them with BC's OK.
 - Notes from the 0.9.1 fresh review: a landing at a lap gate cuts the lap chime (one chime player), "Back on the road" twice in a row shows twice, a restored backup code keeps that slot's old ghost files on disk (hidden by the time match), no test drives the real Tester tools paths that delete ghosts.
+- Notes from the 0.11.0 fresh review: no test key goes to Cherry Blossom Hills (Tester tools does), petals could skip their tick when faded out, petals start above the camera and some end under the ground, `--track=` in look_shot.gd has no range check.
 - Still waiting on BC's details: drive feel and jumps (Needs work, 2026-11-19).
 - Done in v0.9.0: full screen by default in the browser (kit 1.17.0) and no 60 frame cap (G6.20).
 - Playtest sweep results (BC, 2026-11-19, 8:59 PM):
@@ -269,7 +282,7 @@ Each new biome brings its own road, look, one Patch.gg song and about 33 new fin
 | v0.3 (done) | Red Desert | 133 |
 | v0.4 (done) | Autumn Woods | 166 |
 | v0.5 (done) | Coast Road | 198 |
-| v0.6 | Cherry blossom hills | 232 |
+| v0.6 (done in 0.11.0) | Cherry blossom hills | 232 |
 | v0.7 | Tropical island | 266 |
 | v0.8 | Savanna | 300 |
 
